@@ -42,7 +42,7 @@ canvas {
 }
 .steam-dreams-logo {
     width: 100%;
-    max-width: 260px;
+    max-width: 170px;
     filter: drop-shadow(0 0 16px rgba(255, 190, 70, 0.22));
     transition: transform 0.25s ease, filter 0.25s ease;
 }
@@ -65,7 +65,7 @@ canvas {
 }
 @media (min-width: 640px) {
     .sd-cta { gap: 12px; }
-    .steam-dreams-logo { max-width: 300px; }
+    .steam-dreams-logo { max-width: 200px; }
 }
 
 .fade-transition {
